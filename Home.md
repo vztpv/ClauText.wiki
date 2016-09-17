@@ -1,1 +1,1 @@
-Welcome to the Onecard-Game-Test wiki!
+Welcome to the My Data Event Language wiki!
