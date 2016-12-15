@@ -1,1 +1,1 @@
-Welcome to the My Data Event Language wiki!
+Welcome to the ClauText wiki!
